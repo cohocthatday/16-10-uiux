@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./admin.css">
+</head>
+<body>
+    <header>
+    <h1>⚙️ Quản trị hệ thống</h1>
+    <button class="logout" id="logoutBtn">Đăng xuất</button>
+  </header>
+
+  <section>
+    <h2>👥 Quản lý người dùng</h2>
+    <input id="name" placeholder="Họ tên">
+    <input id="email" placeholder="Email">
+    <select id="role">
+      <option value="user">User</option>
+      <option value="admin">Admin</option>
+    </select>
+    <button id="addUserBtn">Thêm</button>
+    <table>
+      <thead><tr><th>Họ tên</th><th>Email</th><th>Vai trò</th><th>Hành động</th></tr></thead>
+      <tbody id="userTable"></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>📦 Quản lý sản phẩm</h2>
+    <input id="pname" placeholder="Tên SP">
+    <input id="pprice" type="number" placeholder="Giá">
+    <input id="pdesc" placeholder="Mô tả">
+    <input id="pimg" placeholder="Link ảnh">
+    <button id="addProductBtn">Thêm</button>
+    <table>
+      <thead><tr><th>Tên</th><th>Giá</th><th>Mô tả</th><th>Ảnh</th><th>Hành động</th></tr></thead>
+      <tbody id="productTable"></tbody>
+    </table>
+  </section>
+    <script src="./admin.js"></script>
+</body>
+</html>
